@@ -1,2 +1,2 @@
 # Turkmen-UD-
-A Universal Dependencies Treebank for Turkmen language
+A Universal Dependencies Treebank for Turkmen Language
