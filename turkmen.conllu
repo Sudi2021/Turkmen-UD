@@ -1,0 +1,406 @@
+# sent_id = 1
+# text = Bu ýerde diri balyklar ýüzüp ýören uly akwarium myhmanlaryň ünsüni özüne çekdi.
+# glossing-gpt5 = this place-LOC alive fish-PL swim-CVB PROG-PTCP big aquarium guest-PL-GEN attention-3SG.POSS-ACC self-3SG.POSS-DAT pull-PST
+1	Bu	bu	DET	Det	_	2	det	_	TokenRange=0:2
+2	ýerde	ýer	NOUN	_	Case=Loc|Number=Sing|Person=3	5	obl	_	TokenRange=3:8
+3	diri	diri	ADJ	Adj	_	4	amod	_	TokenRange=9:13
+4	balyklar	balyk	NOUN	_	Case=Acc|Number=Plur|Person=3	5	nsubj	_	TokenRange=14:22
+5	ýüzüp	ýüz	VERB	Conv	Polarity=Pos|VerbForm=Conv	12	acl	_	TokenRange=23:28
+6	ýören	ýör	AUX	Ptcp	Polarity=Pos|Tense=Pres|VerbForm=Part	5	aux	_	TokenRange=29:34
+7	uly	uly	ADJ	_	_	8	amod	_	TokenRange=35:38
+8	akwarium	akwarium	NOUN	_	Case=Nom|Number=Sing|Person=3	9	nmod	_	TokenRange=39:47
+9	myhmanlaryň	myhman	NOUN	_	Case=Nom|Number=Plur|Person=3	10	nmod:poss	_	TokenRange=48:59
+10	ünsüni	ünsün	NOUN	_	Case=Acc|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	12	obj	_	TokenRange=60:66
+11	özüne	öz	NOUN	_	Case=Dat|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	12	compound	_	TokenRange=67:72
+12	çekdi	çek	VERB	_	Aspect=Perf|Evident=Fh|Number=Sing|Person=3|Polarity=Pos|Tense=Past	0	root	_	SpaceAfter=No|TokenRange=73:78
+13	.	.	PUNCT	Stop	_	12	punct	_	SpaceAfter=No|TokenRange=78:79
+
+# sent_id = 2
+# text = Size şatlyk, ýylgyrmalar we bagt arzuw etmäge rugsat ediň.
+# glossing-gpt5 = you-DAT joy smile-PL and happiness wish do-INF.DAT permission do-IMP.2PL
+1	Size	siz	PRON	Pers	Case=Dat|Number=Plur|Person=2|PronType=Prs	10	obl	_	TokenRange=0:4
+2	şatlyk	şatlyk	NOUN	_	Case=Nom|Number=Sing|Person=3	8	obj	_	SpaceAfter=No|TokenRange=5:11
+3	,	,	PUNCT	Comma	_	4	punct	_	TokenRange=11:12
+4	ýylgyrmalar	ýylgyrma	NOUN	_	Case=Nom|Number=Plur|Person=3	2	conj	_	TokenRange=13:24
+5	we	we	AUX	_	_	6	cc	_	TokenRange=25:27
+6	bagt	bagt	NOUN	_	Case=Nom|Number=Sing|Person=3	2	conj	_	TokenRange=28:32
+7	arzuw	arzuw	NOUN	_	Case=Nom|Number=Sing|Person=3	8	compound	_	TokenRange=33:38
+8	etmäge	et	VERB	Vnoun	Case=Nom|Number=Sing|Person=3|Polarity=Pos|VerbForm=Vnoun	10	cc	_	TokenRange=39:45
+9	rugsat	rugsat	NOUN	_	Case=Nom|Number=Sing|Person=3	10	compound	_	TokenRange=46:52
+10	ediň	et	VERB	_	Mood=Imp|Number=Plur|Person=2|Polarity=Pos	0	root	_	SpaceAfter=No|TokenRange=53:57
+11	.	.	PUNCT	Stop	_	10	punct	_	SpaceAfter=No|TokenRange=57:58
+
+# sent_id = 3
+# text = Bu ýerde uly suwly howdan bolup, onda dürli görnüşli diri balyklar ýüzýärler.
+# glossing-gpt5 = this place-LOC big water-WITH pool-*** be-CVB that-LOC various kind-ADJ alive fish-PL swim-PRS.PROG-3PL
+1	Bu	bu	DET	Det	_	2	det	_	TokenRange=0:2
+2	ýerde	ýer	NOUN	_	Case=Loc|Number=Sing|Person=3	6	obl	_	TokenRange=3:8
+3	uly	uly	ADJ	_	_	6	amod	_	TokenRange=9:12
+4	suwly	suwly	NOUN	_	_	6	amod	_	TokenRange=13:18
+5	howdan	how	NOUN	_	Case=Abl|Number=Sing|Person=3	6	obl	_	TokenRange=19:25
+6	bolup	bol	VERB	Conv	Polarity=Pos|VerbForm=Conv	13	advcl	_	SpaceAfter=No|TokenRange=26:31
+7	,	,	PUNCT	Comma	_	13	punct	_	TokenRange=31:32
+8	onda	o	PRON	Pers	Case=Loc|Number=Sing|Person=3|PronType=Prs	13	obl	_	TokenRange=33:37
+9	dürli	dürli	NOUN	Adj	_	12	amod	_	TokenRange=38:43
+10	görnüşli	görnüşli	NOUN	Adj	_	9	conj	_	TokenRange=44:52
+11	diri	diri	ADJ	Adj	_	12	amod	_	TokenRange=53:57
+12	balyklar	balyk	NOUN	_	Case=Acc|Number=Plur|Person=3	13	nsubj	_	TokenRange=58:66
+13	ýüzýärler	ýüzýä	VERB	_	Aspect=Hab|Number=Plur|Person=3|Polarity=Pos|Tense=Pres	0	root	_	SpaceAfter=No|TokenRange=67:76
+14	.	.	PUNCT	Stop	_	13	punct	_	SpaceAfter=No|TokenRange=76:77
+
+# sent_id = 4
+# text = Özi-de halkymyza bu mesele bilen bagly öz garaýyşlaryny aýtmaga doly mümkinçilik berildi.
+# glossing-gpt5 = self-3SG-ADD people-1PL.POSS-DAT this issue with connect own view-PL-3PL.POSS-ACC say-INF-DAT full opportunity give-PASS-PST
+1	Özi	öz	PRON	_	Case=Nom|Number=Sing|PronType=Prs|Reflex=Yes	14	advmod	_	SpaceAfter=No|TokenRange=0:3
+2	-	-	PUNCT	Punc	_	1	punct	_	SpaceAfter=No|TokenRange=3:4
+3	de	de	ADV	Emph	_	1	advmod:emph	_	TokenRange=4:6
+4	halkymyza	halk	NOUN	_	Case=Dat|Number=Sing|Number[psor]=Plur|Person=3|Person[psor]=1	14	obl	_	TokenRange=7:16
+5	bu	bu	DET	Demons	_	6	det	_	TokenRange=17:19
+6	mesele	mesele	NOUN	_	Case=Acc|Number=Sing|Person=3	8	nmod	_	TokenRange=20:26
+7	bilen	bil	ADP	Ptcp	Polarity=Pos|Tense=Pres|VerbForm=Part	6	case	_	TokenRange=27:32
+8	bagly	bagly	ADJ	_	_	13	amod	_	TokenRange=33:38
+9	öz	öz	PRON	Adj	_	10	nmod	_	TokenRange=39:41
+10	garaýyşlaryny	garaýyş	NOUN	_	Case=Acc|Number=Plur|Person=3	11	obj	_	TokenRange=42:55
+11	aýtmaga	aýt	VERB	Vnoun	Case=Dat|Number=Sing|Person=3|Polarity=Pos|VerbForm=Vnoun	14	advcl	_	TokenRange=56:63
+12	doly	doly	ADJ	_	_	13	amod	_	TokenRange=64:68
+13	mümkinçilik	mümkinçilik	NOUN	_	Case=Nom|Number=Sing|Person=3	14	nsubj:pass	_	TokenRange=69:80
+14	berildi	ber	VERB	_	Aspect=Perf|Evident=Fh|Number=Sing|Person=3|Polarity=Pos|Tense=Past|Voice=Pass	0	root	_	SpaceAfter=No|TokenRange=81:88
+15	.	.	PUNCT	Stop	_	14	punct	_	SpacesAfter=\n|TokenRange=88:89
+
+# sent_id = 5
+# text = Şeýle çäreler özüniň örän oňat netijelerini berdi we kabul edilen çözgütleriň çalt amala aşyrylmagyna ýardam etdi.
+# glossing-gpt5 = such measure-PL self-3SG.POSS-GEN very good result-PL-3SG.POSS-ACC give-PST and acceptance do-PASS-PTCP decision-PL-3SG.POSS-GEN quick realization implement-3SG.POSS-DAT help do-PST
+1	Şeýle	şeýle	DET	_	_	2	det	_	TokenRange=90:95
+2	çäreler	çäre	NOUN	_	Case=Nom|Number=Plur|Person=3	7	nsubj	_	TokenRange=96:103
+3	özüniň	öz	PRON	_	Case=Gen|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	6	nmod:poss	_	TokenRange=104:110
+4	örän	örän	ADV	_	Case=Nom|Number=Sing|Person=3	5	advmod	_	TokenRange=111:115
+5	oňat	oňat	ADJ	_	Case=Nom|Number=Sing|Person=3	6	amod	_	TokenRange=116:120
+6	netijelerini	netije	NOUN	_	Case=Acc|Number=Plur|Number[psor]=Sing|Person=3|Person[psor]=3	7	obj	_	TokenRange=121:133
+7	berdi	ber	VERB	_	Aspect=Perf|Evident=Fh|Number=Sing|Person=3|Polarity=Pos|Tense=Past	0	root	_	TokenRange=134:139
+8	we	we	CCONJ	Zero	_	15	cc	_	TokenRange=140:142
+9	kabul	kabul	NOUN	_	Case=Nom|Number=Sing|Person=3	11	nsubj:pass	_	TokenRange=143:148
+10	edilen	et	VERB	Ptcp	Polarity=Pos|Tense=Pres|VerbForm=Part|Voice=Pass	9	compound:lvc	_	TokenRange=149:155
+11	çözgütleriň	çözgüt	NOUN	_	Case=Gen|Number=Plur|Person=3	14	obl	_	TokenRange=156:167
+12	çalt	çalt	ADV	_	_	13	advmod	_	TokenRange=168:172
+13	amala	amala	NOUN	_	Case=Dat|Number=Sing|Person=3	14	compound	_	TokenRange=173:178
+14	aşyrylmagyna	aşyryl	VERB	_	Case=Dat|Number=Sing|Person=3	15	ccomp	_	TokenRange=179:191
+15	ýardam	ýardam	NOUN	_	Case=Nom|Number=Sing|Person=3	7	conj	_	TokenRange=192:198
+16	etdi	et	VERB	_	Aspect=Perf|Evident=Fh|Number=Sing|Person=3|Polarity=Pos|Tense=Past	15	compound:lvc	_	SpaceAfter=No|TokenRange=199:203
+17	.	.	PUNCT	Stop	_	7	punct	_	SpacesAfter=\n|TokenRange=203:204
+
+# sent_id = 6
+# text = Ýurdumyzyň ýörite we ýokary okuw mekdeplerinde döwlet dilini öwrenmäge berilýän sagatlaryň sany artdyryldy.
+# glossing-gpt5 = country-1PL.POSS-GEN special and higher education school-PL-3SG.POSS-LOC state language-3SG.POSS-ACC learn-INF.DAT give-PASS-PTCP hour-PL-3PL.POSS-GEN number-3SG.POSS increase-CAUS-PASS-PST
+1	Ýurdumyzyň	ýurdumyz	NOUN	_	Case=Nom|Number=Sing|Person=3	6	nmod	_	TokenRange=205:215
+2	ýörite	ýörit	ADJ	_	Case=Dat|Number=Sing|Person=3	5	amod	_	TokenRange=216:222
+3	we	we	CCONJ	_	_	4	cc	_	TokenRange=223:225
+4	ýokary	ýokary	ADJ	_	Case=Nom|Number=Sing|Person=3	2	conj	_	TokenRange=226:232
+5	okuw	okuw	NOUN	_	Case=Nom|Number=Sing|Person=3	6	nmod	_	TokenRange=233:237
+6	mekdeplerinde	mekdep	NOUN	_	Case=Loc|Number=Plur|Number[psor]=Sing|Person=3|Person[psor]=3	9	obl	_	TokenRange=238:251
+7	döwlet	döwlet	NOUN	_	Case=Nom|Number=Sing|Person=3	8	nmod:poss	_	TokenRange=252:258
+8	dilini	dil	NOUN	_	Case=Acc|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	9	obj	_	TokenRange=259:265
+9	öwrenmäge	öwren	VERB	_	Polarity=Pos|VerbForm=Conv	10	advcl	_	TokenRange=266:275
+10	berilýän	ber	VERB	_	_	11	acl	_	TokenRange=276:284
+11	sagatlaryň	sagat	NOUN	_	Case=Nom|Number=Plur|Person=3	12	nmod	_	TokenRange=285:295
+12	sany	san	NOUN	_	Case=Nom|Number=Sing|Person=3	13	nsubj:pass	_	TokenRange=296:300
+13	artdyryldy	art	NOUN	_	Case=Nom|Number=Sing|Person=3	0	root	_	SpaceAfter=No|TokenRange=301:311
+14	.	.	PUNCT	Stop	_	13	punct	_	SpacesAfter=\n|TokenRange=311:312
+
+# sent_id = 7
+# text = Bu ýagdaýda uniwersitet özüniň kadaly talaplaryny ýatyrýar.
+1	Bu	bu	DET	Det	_	2	det	_	TokenRange=0:2
+2	ýagdaýda	ýagdaý	NOUN	_	Case=Loc|Number=Sing|Person=3	7	obl	_	TokenRange=3:11
+3	uniwersitet	uniwersitet	NOUN	_	Case=Nom|Number=Sing|Person=3	7	nsubj	_	TokenRange=12:23
+4	özüniň	öz	NOUN	_	Case=Gen|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	6	nmod:poss	_	TokenRange=24:30
+5	kadaly	kadaly	ADJ	Adj	_	6	amod	_	TokenRange=31:37
+6	talaplaryny	talap	NOUN	_	Case=Acc|Number=Plur|Person=3	7	obj	_	TokenRange=38:49
+7	ýatyrýar	Ýat	VERB	_	Aspect=Hab|Number=Sing|Person=3|Polarity=Pos|Tense=Pres	0	root	_	SpaceAfter=No|TokenRange=50:58
+8	.	.	PUNCT	Stop	_	7	punct	_	SpacesAfter=\n|TokenRange=58:59
+
+# sent_id = 8
+# text = Süýtemdirijileriň biotoparynda 11 görnüşden 14 wekil görkezilipdir.
+1	Süýtemdirijileriň	süýtemdiriji	NOUN	_	Case=Gen|Number=Plur|Person=3	2	nmod:poss	_	TokenRange=60:77
+2	biotoparynda	biotopar	NOUN	_	Case=Loc|Number=Sing|Person=3	7	obl	_	TokenRange=78:90
+3	11	11	NUM	ANum	NumType=Card	4	nummod	_	TokenRange=91:93
+4	görnüşden	görnüş	NOUN	_	Case=Abl|Number=Sing|Person=3	7	obl	_	TokenRange=94:103
+5	14	14	NUM	ANum	NumType=Card	6	nummod	_	TokenRange=104:106
+6	wekil	wekil	NOUN	_	Case=Nom|Number=Sing|Person=3	7	nsubj:pass	_	TokenRange=107:112
+7	görkezilipdir	görkez	VERB	_	_	0	root	_	SpaceAfter=No|TokenRange=113:126
+8	.	.	PUNCT	Stop	_	7	punct	_	SpacesAfter=\n|TokenRange=126:
+
+# sent_id = 9
+# text = Olary Russiýadan, Beýik Britaniýadan,Gyrgyzystandan, Täjigistandan gelen telekeçiler satyn aldylar.
+1	Olary	olar	PRON	_	Case=Nom|Number=Sing|Person=3	12	obj	_	TokenRange=128:133
+2	Russiýadan	Russiýa	PROPN	_	Case=Abl|Number=Sing|Person=3	10	obl	_	SpaceAfter=No|TokenRange=134:144
+3	,	,	PUNCT	Comma	_	4	punct	_	TokenRange=144:145
+4	Beýik	Beýik	ADJ	_	Case=Nom|Number=Sing|Person=3	5	amod	_	TokenRange=146:151
+5	Britaniýadan	Britaniýa	PROPN	_	Case=Abl|Number=Sing|Person=3	2	conj	_	SpaceAfter=No|TokenRange=152:164
+6	,	,	PUNCT	Comma	_	7	punct	_	SpaceAfter=No|TokenRange=164:165
+7	Gyrgyzystandan	Gyrgyzystan	PROPN	Place	Case=Abl|Number=Sing|Person=3	2	conj	_	SpaceAfter=No|TokenRange=165:179
+8	,	,	PUNCT	Comma	_	9	punct	_	TokenRange=179:180
+9	Täjigistandan	Täjigistan	PROPN	_	Case=Abl|Number=Sing|Person=3	2	conj	_	TokenRange=181:194
+10	gelen	gel	VERB	Ptcp	Polarity=Pos|Tense=Pres|VerbForm=Part	11	acl	_	TokenRange=195:200
+11	telekeçiler	telekeçi	NOUN	_	Case=Nom|Number=Plur|Person=3	12	nsubj	_	TokenRange=201:212
+12	satyn	satyn	NOUN	_	Case=Nom|Number=Sing|Person=3	0	root	_	TokenRange=213:218
+13	aldylar	al	VERB	_	Aspect=Perf|Evident=Fh|Number=Plur|Person=3|Polarity=Pos|Tense=Past	12	compound	_	SpaceAfter=No|TokenRange=219:226
+14	.	.	PUNCT	Stop	_	12	punct	_	SpacesAfter=\n|TokenRange=226:227
+
+# sent_id = 10
+# text = MitridatII-niň görkezmesi boýunça hytaýly ilçileri 20000 adamly goşun bilen döwletiň serhedinde garşylapdyrlar.
+1	MitridatII	MitridatII	PROPN	_	Case=Nom|Number=Sing|Person=3	4	nmod:poss	_	SpaceAfter=No|TokenRange=228:238
+2	-	-	PUNCT	Punc	_	1	punct	_	SpaceAfter=No|TokenRange=238:239
+3	niň	niň	PART	iň	_	1	case	_	TokenRange=239:242
+4	görkezmesi	görkezme	VERB	Vnoun	Case=Nom|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3|Polarity=Pos|VerbForm=Vnoun	14	obl	_	TokenRange=243:253
+5	boýunça	boýunça	ADP	_	_	4	case	_	TokenRange=254:261
+6	hytaýly	hytaýly	PROPN	_	Case=Nom|Number=Sing|Person=3	7	nmod:poss	_	TokenRange=262:269
+7	ilçileri	ilçi	NOUN	_	Case=Nom|Number=Plur|Number[psor]=Sing|Person=3|Person[psor]=3	14	nsubj	_	TokenRange=270:278
+8	20000	20000	NUM	ANum	NumType=Card	9	nummod	_	TokenRange=279:284
+9	adamly	adamly	NOUN	_	Case=Nom|Number=Sing|Person=3	10	amod	_	TokenRange=285:291
+10	goşun	goşun	NOUN	_	Case=Acc|Number=Sing|Person=3	14	obl	_	TokenRange=292:297
+11	bilen	bilen	ADP	Ptcp	Polarity=Pos|Tense=Pres|VerbForm=Part	10	case	_	TokenRange=298:303
+12	döwletiň	döwlet	NOUN	_	Case=Nom|Number=Sing|Person=3	13	nmod:poss	_	TokenRange=304:312
+13	serhedinde	serhet	NOUN	_	Case=Loc|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	14	obl	_	TokenRange=313:323
+14	garşylapdyrlar	garşylap	VERB	_	Case=Nom|Number=Plur|Person=3	0	root	_	SpaceAfter=No|TokenRange=324:338
+15	.	.	PUNCT	Stop	_	14	punct	_	SpacesAfter=\n|TokenRange=338:339
+
+# sent_id = 11
+# text = Şu pursatlarda iň arzyly umytlaryň ýerine ýetýändigini alamatlandyrýan yşyklar hatara düzülen ýyldyzlary ýatlatdy.
+1	Şu	şu	DET	Det	_	2	det	_	TokenRange=340:342
+2	pursatlarda	pursat	NOUN	_	Case=Loc|Number=Plur|Person=3	13	obl	_	TokenRange=343:354
+3	iň	iň	ADV	_	Case=Nom|Number=Sing|Person=3	4	advmod	_	TokenRange=355:357
+4	arzyly	arzyly	ADJ	_	_	5	amod	_	TokenRange=358:364
+5	umytlaryň	umyt	NOUN	_	Case=Gen|Number=Plur|Person=3	6	nmod:poss	_	TokenRange=365:374
+6	ýerine	ýer	NOUN	_	Case=Dat|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	8	obl	_	TokenRange=375:381
+7	ýetýändigini	ýetýän	VERB	Ptcp	Case=Acc|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	8	obj	_	TokenRange=382:394
+8	alamatlandyrýan	alamatlan	VERB	Ptcp	Polarity=Pos|Tense=Pres|VerbForm=Part	9	acl	_	TokenRange=395:410
+9	yşyklar	yşyk	NOUN	_	Case=Nom|Number=Plur|Person=3	13	nsubj	_	TokenRange=411:418
+10	hatara	hatar	NOUN	_	Case=Dat|Number=Sing|Person=3	11	obl	_	TokenRange=419:425
+11	düzülen	düzül	VERB	Ptcp	Polarity=Pos|Tense=Pres|VerbForm=Part|Voice=Pass	12	acl	_	TokenRange=426:433
+12	ýyldyzlary	ýyldyz	NOUN	_	Case=Acc|Number=Plur|Person=3	13	obj	_	TokenRange=434:444
+13	ýatlatdy	ýatla	VERB	_	Aspect=Perf|Evident=Fh|Number=Sing|Person=3|Polarity=Pos|Tense=Past|Voice=Cau	0	root	_	SpaceAfter=No|TokenRange=445:453
+14	.	.	PUNCT	Stop	_	13	punct	_	SpacesAfter=\n|TokenRange=453:454
+
+# sent_id = 12
+# text = Seýdiniň nebiti gaýtadan işleýän zawodynda öndürilen dizel ýangyjyny satyn aldylar.
+1	Seýdiniň	seý	PROPN	_	Aspect=Perf|Evident=Fh|Number=Plur|Person=2|Polarity=Pos|Tense=Past	2	nmod	_	TokenRange=484:492
+2	nebiti	nebit	NOUN	_	Case=Acc|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	3	nmod	_	TokenRange=493:499
+3	gaýtadan	gaýta	NOUN	_	Case=Abl|Number=Sing|Person=3	4	obl	_	TokenRange=500:508
+4	işleýän	işle	VERB	_	_	5	acl	_	TokenRange=509:516
+5	zawodynda	zawodyn	NOUN	_	Case=Loc|Number=Sing|Person=3	6	obl	_	TokenRange=517:526
+6	öndürilen	ön	VERB	Ptcp	Polarity=Pos|Tense=Pres|VerbForm=Part|Voice=Pass	8	acl	_	TokenRange=527:536
+7	dizel	dizel	NOUN	Adj	_	8	nmod	_	TokenRange=537:542
+8	ýangyjyny	ýangyjyny	NOUN	_	_	9	obj	_	TokenRange=543:552
+9	satyn	satyn	NOUN	_	Case=Nom|Number=Sing|Person=3	0	root	_	TokenRange=553:558
+10	aldylar	al	VERB	_	Aspect=Perf|Evident=Fh|Number=Plur|Person=3|Polarity=Pos|Tense=Past	9	compound	_	SpaceAfter=No|TokenRange=559:566
+11	.	.	PUNCT	Stop	_	9	punct	_	SpaceAfter=No|TokenRange=566:567
+
+# sent_id = 13
+# text = Deňiz ýakasynyň özünde-de gözellikler az däl.
+# glossing-claud4.6 = sea shore-3SG.POSS-GEN self-3SG.POSS-LOC-too beauty-PL few not.3SG.COP.PRS
+1	Deňiz	Deňiz	PROPN	_	Case=Nom|Number=Sing|Person=3	2	nmod	_	TokenRange=0:5
+2	ýakasynyň	Ýaka	NOUN	_	Case=Nom|Number=Sing|Person=3	3	nmod	_	TokenRange=6:15
+3	özünde	öz	PRON	_	Case=Loc|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	7	obl	_	SpaceAfter=No|TokenRange=16:22
+4	-	-	PUNCT	Punc	_	3	punct	_	SpaceAfter=No|TokenRange=22:23
+5	de	de	ADV	Emph	_	3	advmod:emph	_	TokenRange=23:25
+6	gözellikler	gözellik	NOUN	_	Case=Nom|Number=Plur|Person=3	7	nsubj	_	TokenRange=26:37
+7	az	az	ADJ	_	_	0	root	_	TokenRange=38:40
+8	däl	däl	ADV	_	Case=Nom|Number=Sing|Person=3	7	advmod:neg	_	SpaceAfter=No|TokenRange=41:44
+9	.	.	PUNCT	Stop	_	7	punct	_	SpacesAfter=\s\n|TokenRange=44:45
+
+# sent_id = 14
+# text = Pursady elden bermeli däldi.
+# glossing-gpt = opportunity-ACC hand-ABL give-NEC not-3SG.COP.PAST
+1	Pursady	Pursad	NOUN	_	Case=Nom|Number=Sing|Person=3	2	obj	_	TokenRange=47:54
+2	elden	el	NOUN	_	Case=Abl|Number=Sing|Person=3	0	root	_	TokenRange=55:60
+3	bermeli	bermeli	VERB	Adj	_	2	compound:lvc	_	TokenRange=61:68
+4-5	däldi	_	_	_	_	_	_	_	SpaceAfter=No
+4	däl	däl	ADV	_	Aspect=Perf|Evident=Fh|Number=Sing|Person=3|Polarity=Pos|Tense=Past	2	advmod:neg	_	_
+5	di	i	AUX	_	_	2	cop	_	_
+6	.	.	PUNCT	Stop	_	2	punct	_	SpacesAfter=\n|TokenRange=74:75
+
+# sent_id = 15
+# text = Eline oňat kitap düşen adam hiç haçan ýalňyz däldir.
+# glossing-gpt = hand-3SG.POSS-DAT good book fall-PTCP person ever time lonely not-3SG.COP.PRES
+1	Eline	el	NOUN	_	Case=Dat|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	4	obl	_	TokenRange=76:81
+2	oňat	oňat	ADJ	_	Case=Nom|Number=Sing|Person=3	3	amod	_	TokenRange=82:86
+3	kitap	kitap	NOUN	_	Case=Acc|Number=Sing|Person=3	4	nsubj	_	TokenRange=87:92
+4	düşen	düş	VERB	Ptcp	Polarity=Pos|Tense=Pres|VerbForm=Part	5	acl	_	TokenRange=93:98
+5	adam	adam	NOUN	_	Case=Nom|Number=Sing|Person=3	8	nsubj	_	TokenRange=99:103
+6	hiç	hiç	ADV	_	_	7	amod	_	TokenRange=104:107
+7	haçan	haçan	NOUN	_	Case=Nom|Number=Sing|Person=3	8	advmod	_	TokenRange=108:113
+8	ýalňyz	Ýalňyz	ADJ	_	Case=Nom|Number=Sing|Person=3	0	root	_	TokenRange=114:120
+9-10	däldir	_	_	_	_	_	_	_	SpaceAfter=No
+9	däl	däl	ADV	_	Case=Nom|Number=Sing|Person=3	8	advmod:neg	_	_
+10	dir	i	AUX	_	_	8	cop	_	_
+11	.	.	PUNCT	Stop	_	8	punct	_	SpacesAfter=\n|TokenRange=127:128
+
+# sent_id = 16
+# text = Bu hakda jedelleriň soňy ýok.
+# glossing-gpt = this about-DAT fight-PL-GEN end-3SG.POSS not.exist-3SG.COP.PRES
+1	Bu	bu	DET	Det	_	2	det	_	TokenRange=129:131
+2	hakda	hâk	NOUN	_	Case=Loc|Number=Sing|Person=3	5	obl	_	TokenRange=132:137
+3	jedelleriň	jedel	NOUN	_	Case=Gen|Number=Plur|Person=3	4	nmod:poss	_	TokenRange=138:148
+4	soňy	soňy	NOUN	_	Case=Nom|Number=Sing|Person=3	5	nsubj	_	TokenRange=149:153
+5	ýok	ýok	ADJ	Exist	Number=Sing|Person=3|Polarity=Neg	0	root	_	SpaceAfter=No|TokenRange=154:157
+6	.	.	PUNCT	Stop	_	5	punct	_	SpacesAfter=\s\n|TokenRange=157:158
+
+# sent_id = 17
+# text = Toparyň kätibiniň ses bermek hukugy ýokdur.
+# glossing-gpt = group-GEN secretary-GEN voice give-NOUN right-3SG.COP.PRS not.exist-3SG.COP.PRS
+1	Toparyň	Topar	NOUN	_	Case=Nom|Number=Sing|Person=3	2	nmod:poss	_	_
+2	kätibiniň	kätip	NOUN	_	Case=Gen|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	5	nmod:poss	_	TokenRange=168:177
+3	ses	ses	NOUN	_	Case=Nom|Number=Sing|Person=3	5	acl	_	TokenRange=178:181
+4	bermek	bermek	NOUN	_	Case=Nom|Number=Sing|Person=3	3	compound	_	TokenRange=182:188
+5	hukugy	hukugy	NOUN	_	Case=Nom|Number=Sing|Person=3	6	nsubj	_	TokenRange=189:195
+6-7	ýokdur	_	_	_	_	_	_	_	SpaceAfter=No
+6	ýok	ýok	ADJ	_	Case=Nom|Number=Sing|Person=3	0	root	_	_
+7	dur	i	AUX	_	_	6	aux	_	_
+8	.	.	PUNCT	Stop	_	6	punct	_	SpacesAfter=\s\n|TokenRange=202:203
+
+# sent_id = 18
+# text = Konserte gelenlerden ýaňa zalda ýer ýokdy.
+# glossing-gpt =  concert-DAT come-PTCP-PL-ABL because.of hall-LOC place not.exist-3SG.COP.PAST
+1	Konserte	konsert	NOUN	_	Case=Dat|Number=Sing|Person=3	2	obl	_	TokenRange=205:213
+2	gelenlerden	gel	VERB	Ptcp	Aspect=Perf|Case=Abl|Number=Sing|Person=3|Polarity=Pos|Tense=Past|VerbForm=Part	6	advcl	_	TokenRange=214:225
+3	ýaňa	ýaňa	ADP	_	_	2	mark	_	TokenRange=226:230
+4	zalda	zal	NOUN	_	Case=Loc|Number=Sing|Person=3	6	obl	_	TokenRange=231:236
+5	ýer	ýer	NOUN	_	Case=Nom|Number=Sing|Person=3	6	nsubj	_	TokenRange=237:240
+6-7	ýokdy	_	_	_	_	_	_	_	SpaceAfter=No
+6	ýok	ýok	ADJ	_	Case=Nom|Number=Sing|Person=3	0	root	_	_
+7	dy	i	AUX	_	_	6	aux	_	_
+8	.	.	PUNCT	Stop	_	6	punct	_	SpacesAfter=\s\n|TokenRange=246:247
+
+# sent_id = 19
+# text = Sebäbi okamaga wagt ýokdy.
+# glossing-gpt = reason-ACC read-DAT time not.exist-3SG.COP.PAST
+1	Sebäbi	sebäp	NOUN	_	Case=Acc|Number=Sing|Person=3	2	obj	_	TokenRange=249:255
+2	okamaga	oka	VERB	Vnoun	Case=Dat|Number=Sing|Person=3|Polarity=Pos|VerbForm=Vnoun	4	obl	_	TokenRange=256:263
+3	wagt	wagt	NOUN	_	Case=Nom|Number=Sing|Person=3	4	nsubj	_	TokenRange=264:268
+4-5	ýokdy	_	_	_	_	_	_	_	SpaceAfter=No
+4	ýok	ýok	ADJ	_	Case=Nom|Number=Sing|Person=3	0	root	_	_
+5	dy	i	AUX	_	_	4	aux	_	_
+6	.	.	PUNCT	Stop	_	4	punct	_	SpacesAfter=\n|TokenRange=274:275
+
+# sent_id = 20
+# text = Şol sandyk kitapdan doly eken.
+# glossing-gpt = that box book-ABL full be-3SG.COP.PAST
+1	Şol	şol	NOUN	_	Case=Nom|Number=Sing|Person=3	4	nsubj	_	_
+2	sandyk	sandyk	NOUN	_	Case=Nom|Number=Sing|Person=3	1	compound:redup	_	TokenRange=280:286
+3	kitapdan	kitap	NOUN	_	Case=Abl|Number=Sing|Person=3	4	obl	_	TokenRange=287:295
+4	doly	doly	NOUN	_	Case=Nom|Number=Sing|Person=3	0	root	_	TokenRange=296:300
+5	eken	ek	VERB	Ptcp	Polarity=Pos|Tense=Pres|VerbForm=Part	4	compound	_	SpaceAfter=No|TokenRange=301:305
+6	.	.	PUNCT	Stop	_	4	punct	_	SpacesAfter=\n|TokenRange=305:306
+
+# sent_id = 21
+# text = Güýçli bol, her gün sende täze meseleler döräp biler!
+# glossing-gpt = strong be.IMP every day you-LOC new problem-PL arise-CVB be.able-AOR
+1	Güýçli	güýçli	ADJ	Adj	_	2	amod	_	TokenRange=332:338
+2	bol	bol	VERB	Adj	_	9	parataxis	_	SpaceAfter=No|TokenRange=339:342
+3	,	,	PUNCT	Comma	_	9	punct	_	TokenRange=342:343
+4	her	her	DET	Det	_	5	det	_	TokenRange=344:347
+5	gün	gün	NOUN	_	Case=Nom|Number=Sing|Person=3	9	obl	_	TokenRange=348:351
+6	sende	sen	PRON	Pers	Case=Loc|Number=Sing|Person=3	9	obl	_	TokenRange=352:357
+7	täze	täze	ADJ	Adj	_	8	amod	_	TokenRange=358:362
+8	meseleler	mesele	NOUN	_	Case=Acc|Number=Plur|Person=3	9	nsubj	_	TokenRange=363:372
+9	döräp	dör	VERB	Conv	Polarity=Pos|VerbForm=Conv	0	root	_	TokenRange=373:378
+10	biler	bil	AUX	Pers	Case=Nom|Number=Plur|Person=3	9	aux	_	SpaceAfter=No|TokenRange=379:384
+11	!	!	PUNCT	Excl	_	9	punct	_	SpacesAfter=\s\n|TokenRange=384:385
+
+# sent_id = 22
+# text = Bu ýerde arzuwlarymyz hasyl bolýar.
+# glossing-gpt = this place wishe-PL-1PL.POSS fulfilled be-AOR
+1	Bu	bu	DET	Det	_	2	det	_	TokenRange=387:389
+2	ýerde	ýer	NOUN	_	Case=Loc|Number=Sing|Person=3	4	obl	_	TokenRange=390:395
+3	arzuwlarymyz	arzuw	NOUN	_	Case=Nom|Number=Sing|Person=3	4	nsubj	_	TokenRange=396:408
+4	hasyl	hasyl	NOUN	_	Case=Nom|Number=Sing|Person=3	0	root	_	TokenRange=409:414
+5	bolýar	bol	VERB	_	Aspect=Hab|Number=Sing|Person=3|Polarity=Pos|Tense=Pres	4	compound:lvc	_	SpaceAfter=No|TokenRange=415:421
+6	.	.	PUNCT	Stop	_	4	punct	_	SpacesAfter=\n|TokenRange=421:422
+
+# sent_id = 23
+# text = Biz bu ýeriň adamlarynyň myhmansöýerliginden razy bolduk.
+# glossing-gpt = we this place-GEN people-3SG.POSS-GEN hospitality-PART-3SG.POSS-ABL pleased be-1PL.PAST
+1	Biz	biz	PRON	Pers	Case=Nom|Number=Plur|Person=1|PronType=Prs	6	nsubj	_	TokenRange=423:426
+2	bu	bu	DET	Demons	_	3	det	_	TokenRange=427:429
+3	ýeriň	ýeriň	NOUN	_	Case=Nom|Number=Sing|Person=3	4	nmod:poss	_	TokenRange=430:435
+4	adamlarynyň	adam	NOUN	_	Case=Nom|Number=Sing|Person=3	5	nmod:poss	_	TokenRange=436:447
+5	myhmansöýerliginden	myhmansöýerlig	NOUN	_	Case=Abl|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	6	obl	_	TokenRange=448:467
+6	razy	razy	NOUN	_	Case=Nom|Number=Sing|Person=3	0	root	_	TokenRange=468:472
+7	bolduk	bol	AUX	_	Aspect=Perf|Evident=Fh|Number=Plur|Person=1|Polarity=Pos|Tense=Past	6	cop	_	SpaceAfter=No|TokenRange=473:479
+8	.	.	PUNCT	Stop	_	6	punct	_	SpacesAfter=\s\n|TokenRange=479:48
+
+# sent_id = 24
+# text = Iň zerur harytlar üçin hem şähere gitmeli bolýardy.
+# glossing-gpt = most necessary good-PL for also city-DAT go-NEC be-3SG.COP-PROG-PAST
+1	Iň	Iň	ADV	_	Case=Nom|Number=Sing|Person=3	3	advmod	_	TokenRange=482:484
+2	zerur	zerur	ADJ	Adj	_	3	amod	_	TokenRange=485:490
+3	harytlar	haryt	NOUN	_	Case=Nom|Number=Plur|Person=3	7	obl	_	TokenRange=491:499
+4	üçin	üçin	ADP	PCNom	_	3	case	_	TokenRange=500:504
+5	hem	hem	ADV	_	_	3	advmod:emph	_	TokenRange=505:508
+6	şähere	şäher	NOUN	_	Case=Dat|Number=Sing|Person=3	7	obl	_	TokenRange=509:515
+7	gitmeli	git	VERB	_	Mood=Nec|Number=Sing|Person=3|Polarity=Pos	0	root	_	TokenRange=516:523
+8	bolýardy	bol	AUX	_	Case=Nom|Number=Sing|Person=3	7	cop	_	SpaceAfter=No|TokenRange=524:532
+9	.	.	PUNCT	Stop	_	7	punct	_	SpacesAfter=\n|TokenRange=532:533
+
+# sent_id = 25
+# text = Täze köprüniň ganatlary uzyn.
+# glossing = new bridge-GEN wing-PL-3SG.POSS long
+1	Täze	Täze	PROPN	_	Case=Nom|Number=Sing|Person=3	2	amod	_	TokenRange=658:662
+2	köprüniň	köprü	NOUN	_	Case=Gen|Number=Sing|Person=3	3	nmod:poss	_	TokenRange=663:671
+3	ganatlary	ganat	NOUN	_	_	4	nsubj	_	TokenRange=672:681
+4	uzyn	uzyn	ADJ	_	Case=Nom|Number=Sing|Person=3	0	root	_	SpaceAfter=No|TokenRange=682:686
+5	.	.	PUNCT	Stop	_	4	punct	_	SpacesAfter=\n|TokenRange=686:687
+
+# sent_id = 26
+# text = Ol gaty akylly.
+# glossing = he very intelligent
+1	Ol	ol	PRON	_	Mood=Imp|Number=Sing|Person=2|Polarity=Pos	3	nsubj	_	TokenRange=688:690
+2	gaty	gaty	ADV	_	Case=Nom|Number=Sing|Person=3	3	advcl	_	TokenRange=691:695
+3	akylly	akylly	ADJ	_	Case=Nom|Number=Sing|Person=3	0	root	_	SpaceAfter=No|TokenRange=696:702
+4	.	.	PUNCT	Stop	_	3	punct	_	SpacesAfter=\s\n|TokenRange=702:703
+
+# sent_id = 27
+# text = Bu barada okyjylarymyza gürrüň beräýseňiz?
+# glossing = this about-LOC reader-PL-1PL.POSS-DAT story tell-IMP-2PL
+1	Bu	bu	DET	Det	_	2	det	_	TokenRange=930:932
+2	barada	bara	NOUN	_	Case=Loc|Number=Sing|Person=3	5	obl	_	TokenRange=933:939
+3	okyjylarymyza	okyjy	NOUN	_	Case=Dat|Number=Plur|Number[psor]=Plur|Person=3|Person[psor]=1	5	obl	_	TokenRange=940:953
+4	gürrüň	gürrüň	NOUN	_	Mood=Imp|Number=Sing|Person=2|Polarity=Pos	5	compound:lvc	_	TokenRange=954:960
+5	beräýseňiz	beräý	VERB	_	Aspect=Hab|Number=Plur|Person=1|Polarity=Pos|Tense=Pres	0	root	_	SpaceAfter=No|TokenRange=961:971
+6	?	?	PUNCT	Ques	_	5	punct	_	SpacesAfter=\s\n|TokenRange=971:972
+
+# sent_id = 28
+# text = Dilde halkyň ruhy ýaşaýar.
+# glossing = language-LOC people-GEN soul-3SG.POSS live-3SG.PROG
+1	Dilde	dil	NOUN	_	Case=Loc|Number=Sing|Person=3	4	obl	_	TokenRange=0:5
+2	halkyň	halk	NOUN	_	Case=Nom|Number=Sing|Person=3	3	nmod:poss	_	TokenRange=6:12
+3	ruhy	ruh	NOUN	_	Case=Nom|Number=Sing|Person=3	4	nsubj	_	TokenRange=13:17
+4	ýaşaýar	ýaşa	VERB	_	Aspect=Hab|Number=Sing|Person=3|Polarity=Pos|Tense=Pres	0	root	_	SpaceAfter=No|TokenRange=18:25
+5	.	.	PUNCT	Stop	_	4	punct	_	SpacesAfter=\n|TokenRange=25:26
+
+# sent_id = 29
+# text = Türkmen dilini öwretmek üçin ýörite okuwlar guraldy.
+# glossing = Turkmen language-ACC teach-INF for special classes organize-PASS-PAST
+1	Türkmen	Türkmen	PROPN	_	Case=Nom|Number=Sing|Person=3	2	nmod:poss	_	TokenRange=146:153
+2	dilini	dil	NOUN	_	Case=Acc|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	3	obj	_	TokenRange=154:160
+3	öwretmek	öwret	VERB	Vnoun	Case=Nom|Number=Sing|Person=3|Polarity=Pos|VerbForm=Vnoun	7	advcl	_	TokenRange=161:169
+4	üçin	üçin	ADP	PCNom	_	3	case	_	TokenRange=170:174
+5	ýörite	ýörite	ADJ	Adj	_	6	amod	_	TokenRange=175:181
+6	okuwlar	okuw	NOUN	_	Case=Nom|Number=Plur|Person=3	7	nsubj	_	TokenRange=182:189
+7	guraldy	gur	VERB	_	Aspect=Perf|Evident=Fh|Number=Sing|Person=3|Polarity=Pos|Tense=Past	0	root	_	SpaceAfter=No|TokenRange=190:197
+8	.	.	PUNCT	Stop	_	7	punct	_	SpacesAfter=\n|TokenRange=197:198
+
+# sent_id = 30
+# text = Etrapda 3 şaherce, 8 geneşlik we 7 oba bar.
+# glossing = around-LOC 3 city, 8 wide(.area) and 7 village exist-3SG.COP.PRS
+1	Etrapda	Etrapda	NOUN	_	Case=Loc|Number=Sing|Person=3	10	obl	_	TokenRange=27:34
+2	3	3	NUM	NNum	Case=Nom|Number=Sing|NumType=Card|Person=3	3	nummod	_	TokenRange=35:36
+3	şaherce	şaherce	NOUN	_	Case=Nom|Number=Sing|Person=3	10	nsubj	_	SpaceAfter=No|TokenRange=37:44
+4	,	,	PUNCT	Comma	_	6	punct	_	TokenRange=44:45
+5	8	8	NUM	ANum	NumType=Card	6	nummod	_	TokenRange=46:47
+6	geneşlik	geneşlik	NOUN	_	Case=Nom|Number=Sing|Person=3	3	conj	_	TokenRange=48:56
+7	we	we	CCONJ	Zero	_	9	cc	_	TokenRange=57:59
+8	7	7	NUM	ANum	NumType=Card	9	nummod	_	TokenRange=60:61
+9	oba	oba	NOUN	_	Case=Nom|Number=Sing|Person=3	6	conj	_	TokenRange=62:65
+10	bar	bar	ADJ	_	Case=Nom|Number=Sing|Person=3	0	root	_	SpaceAfter=No
+11	.	.	PUNCT	Stop	_	10	punct	_	_
+
